@@ -1,0 +1,17 @@
+{
+    "malicious_domains": [
+        "example-c2-spyware[.]net",
+        "track-update-service.org"
+    ],
+    "malicious_ips": [
+        "192.0.2.100",
+        "198.51.100.0/24"
+    ],
+    "suspicious_processes": [
+        "roleaboutd",
+        "com.apple.webkit.networking.fake"
+    ],
+    "malicious_hashes": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+    ]
+}
