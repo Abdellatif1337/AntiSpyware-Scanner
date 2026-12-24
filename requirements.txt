@@ -1,0 +1,4 @@
+psutil
+yara-python
+customtkinter
+pyinstaller
